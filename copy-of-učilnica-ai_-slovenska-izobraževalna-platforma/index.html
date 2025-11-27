@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="sl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Učilnica AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                '50': 'hsl(var(--primary-50))',
+                '100': 'hsl(var(--primary-100))',
+                '200': 'hsl(var(--primary-200))',
+                '300': 'hsl(var(--primary-300))',
+                '400': 'hsl(var(--primary-400))',
+                '500': 'hsl(var(--primary-500))',
+                '600': 'hsl(var(--primary-600))',
+                '700': 'hsl(var(--primary-700))',
+                '800': 'hsl(var(--primary-800))',
+                '900': 'hsl(var(--primary-900))',
+                '950': 'hsl(var(--primary-950))',
+              },
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'slide-in': {
+                '0%': { transform: 'translateX(100%)' },
+                '100%': { transform: 'translateX(0)' },
+              }
+            },
+            animation: {
+              'fade-in': 'fade-in 0.5s ease-out forwards',
+              'slide-in': 'slide-in 0.3s ease-out forwards',
+            }
+          }
+        }
+      }
+    </script>
+    <style type="text/css">
+      :root {
+        --primary-50: 220 89% 95%;
+        --primary-100: 220 89% 90%;
+        --primary-200: 220 89% 80%;
+        --primary-300: 220 89% 70%;
+        --primary-400: 220 89% 60%;
+        --primary-500: 220 89% 50%;
+        --primary-600: 220 89% 45%;
+        --primary-700: 220 89% 40%;
+        --primary-800: 220 89% 35%;
+        --primary-900: 220 89% 30%;
+        --primary-950: 220 89% 25%;
+      }
+      /* Custom scrollbar for a modern look */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background-color: hsl(var(--primary-300));
+        border-radius: 20px;
+        border: 3px solid transparent;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background-color: hsl(var(--primary-700));
+      }
+    </style>
+  <!-- Libraries for file processing -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.7.2/mammoth.browser.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^11.3.19"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-50 antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
